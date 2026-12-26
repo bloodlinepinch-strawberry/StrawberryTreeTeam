@@ -15,5 +15,7 @@
 - LucioUK — Evaluador beta y reportador de errores
 - Mauro — Evaluador beta y reportador de errores
 
+### 🛡️ Staff discord
 
-
+- LucioUK — Helper principal y Staff de STT
+- Garra — Helper principal y Staff de STT
