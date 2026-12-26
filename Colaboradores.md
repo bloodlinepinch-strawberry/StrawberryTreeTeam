@@ -13,7 +13,7 @@
 
 - Garra — Evaluador beta y reportador de errores
 - LucioUK — Evaluador beta y reportador de errores
-- Mauro — Evaluador beta y reportador de errores
+- Mauu — Evaluador beta y reportador de errores
 
 ### 🛡️ Staff discord
 
