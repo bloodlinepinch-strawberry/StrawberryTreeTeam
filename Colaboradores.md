@@ -1,16 +1,16 @@
-\## 🍓 Colaboradores de STT
+## 🍓 Colaboradores de STT
 
 
 
-\### 💻 Desarrollo
+### 💻 Desarrollo
 
-\- Pinch — Desarrollador principal
+- BlnPinch — Desarrollador principal
 
 
 
 \### 🧪 Pruebas beta
 
-\- Garra — Evaluador beta y reportador de errores
+- Garra — Evaluador beta y reportador de errores
 
 
 
