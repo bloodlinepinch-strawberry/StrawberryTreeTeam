@@ -8,7 +8,7 @@
 
 
 
-\### 🧪 Pruebas beta
+### 🧪 Pruebas beta
 
 - Garra — Evaluador beta y reportador de errores
 
