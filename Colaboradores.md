@@ -17,5 +17,6 @@
 
 ### 🛡️ Staff discord
 
+- Cayyy — Staff prioritario de STT
 - LucioUK — Helper principal y Staff de STT
 - Garra — Helper principal y Staff de STT
